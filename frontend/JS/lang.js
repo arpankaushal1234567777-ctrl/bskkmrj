@@ -29,7 +29,7 @@
       footerContactLink: "संपर्क करें",
       heroTagline: "भारतीय श्रमिक कामगार कर्मचारी महासंघ राजस्थान",
       heroHeading: "BSKKMRJ",
-      heroQuote: "भारतीय श्रमिक संघ: विकास की गाड़ी की एक महत्वपूर्ण धारा!",
+      heroQuote: "\"भारतीय श्रमिक संघ: विकास की गाड़ी की एक महत्वपूर्ण धारा!\"",
       ctaAbout: "About Us",
       ctaJoin: "Join BSKKMRJ",
       ctaDonate: "Make Donation",
